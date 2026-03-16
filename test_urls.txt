@@ -1,0 +1,13 @@
+Phishing-like (synthetic, safe):
+http://login.facebook.com/verify-account?user=alice
+https://secure-payments.paytm.com/signin?next=/account
+http://microsoft-support.example.com/update/credentials
+http://accounts.instagram.com@meta.com/
+http://192.168.1.100/secure/login
+
+Real-like
+https://www.google.com
+https://www.amazon.com
+https://www.wikipedia.org
+https://www.github.com 
+https://www.stackoverflow.com
